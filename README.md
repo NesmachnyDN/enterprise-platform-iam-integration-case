@@ -1,5 +1,7 @@
 # Централизованное управление доступом к корпоративной платформе
 
+**Архитектурный кейс:** [Архитектура интеграции IAM и RBAC в корпоративной платформе](https://nesmachniy.ru/cases/enterprise-iam-integration-architecture/) · [English case study](https://nesmachniy.ru/en/cases/enterprise-iam-integration-architecture/).
+
 **Архитектурный кейс интеграции Enterprise IAM / IdM, корпоративного каталога и RBAC прикладной платформы**
 
 [English version](README.en.md)
