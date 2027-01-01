@@ -1,5 +1,7 @@
 # Centralized IAM Integration for an Enterprise Platform
 
+**Architecture case study:** [Enterprise IAM integration architecture: directory groups, RBAC and access governance](https://nesmachniy.ru/en/cases/enterprise-iam-integration-architecture/) · [Русская версия кейса](https://nesmachniy.ru/cases/enterprise-iam-integration-architecture/).
+
 **Architecture case study for integrating Enterprise IAM / IdM, an enterprise directory, and application RBAC**
 
 [Русская версия](README.md)
